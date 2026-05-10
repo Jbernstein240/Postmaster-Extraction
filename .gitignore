@@ -1,0 +1,11 @@
+# Ignore credentials and auth tokens
+credentials.json
+token.json
+
+# Ignore generated CSV data
+*.csv
+
+# Python ignores
+__pycache__/
+*.pyc
+.env
